@@ -70,3 +70,25 @@ Educational and experimental AI prototype.
 This application does not perform scientifically
 validated animal-language translation, audio
 classification, or veterinary diagnosis.
+
+## Application Screenshots
+
+### Homepage
+
+![Homepage](docs/images/homepage.webp)
+
+### AI-Generated Book Cover
+
+![Book Cover](docs/images/book-cover.webp)
+
+### Educational Content
+
+![Educational Content](docs/images/educational-content.webp)
+
+### Generative AI Workflow
+
+![Application Flow](docs/images/application-flow.webp)
+
+## Application Demonstration
+
+[Watch Demo Video](docs/demo/cat-app-demo.mp4)
